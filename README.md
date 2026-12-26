@@ -1,4 +1,4 @@
 ## Hi 👋
 
 - 🌱 I’m learning GAME DEVELOPMENT and AGENT CODING
-- 📫 WeChat：abcomnet
+- 📫 email: 944418001@qq.com / wldxiaobai@gmail.com
